@@ -1,7 +1,10 @@
-Session:
+session:
   user:
     id
     email
     firstName
     lastName
     username
+spots
+reviews
+images

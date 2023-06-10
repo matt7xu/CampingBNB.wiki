@@ -5,6 +5,7 @@ session:
     firstName
     lastName
     username
+``
 spots
 reviews
 images

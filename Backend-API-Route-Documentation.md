@@ -1,9 +1,3 @@
-# `AirBnB Clone`
-
-## Database Schema Design
-
-<img width="888" alt="schema" src="https://user-images.githubusercontent.com/97821049/230536721-1f4b2ec4-ceb4-4332-8fe2-1f818ee6496a.png">
-
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION

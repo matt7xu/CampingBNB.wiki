@@ -1,7 +1,7 @@
 <img width="765" alt="Screen Shot 2023-09-13 at 9 48 42 PM" src="https://github.com/matt7xu/CampingBNB/assets/97821049/35f996a2-1137-4e2d-83c0-c7fe3c193e43">
 
 
-Table spots {
+Table spots 
   id integer [primary key]
   ownerId integer
   address varchar
@@ -15,9 +15,9 @@ Table spots {
   price integer
   createdAt timestamp
   updatedAt timestamp
-}
 
-Table bookings {
+
+Table bookings 
   id integer [primary key]
   spotId integer
   userId integer
@@ -25,9 +25,9 @@ Table bookings {
   endDate timestamp
   created_at timestamp
   updated_at timestamp
-}
 
-Table users {
+
+Table users 
   id integer [primary key]
   firstName varchar
   lastName varchar
@@ -36,9 +36,9 @@ Table users {
   password varchar
   createdAt timestamp
   updatedAt timestamp
-}
 
-Table reviews {
+
+Table reviews 
   id integer [primary key]
   userId integer
   spotId integer
@@ -46,22 +46,21 @@ Table reviews {
   stars integer
   createdAt timestamp
   updatedAt timestamp
-}
 
-Table spotImages {
+
+Table spotImages 
   id integer [primary key]
   spotId integer
   url varchar
   preview boolean
   createdAt timestamp
   updatedAt timestamp
-}
 
-Table reviewImages {
+
+Table reviewImages 
   id integer [primary key]
   reviewId integer
   spotId integer
   url varchar
   createdAt timestamp
   updatedAt timestamp
-}
